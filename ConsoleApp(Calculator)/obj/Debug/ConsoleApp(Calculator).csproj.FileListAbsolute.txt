@@ -1,0 +1,7 @@
+C:\С#\71\ConsoleApp(Calculator)\bin\Debug\ConsoleApp(Calculator).exe.config
+C:\С#\71\ConsoleApp(Calculator)\bin\Debug\ConsoleApp(Calculator).exe
+C:\С#\71\ConsoleApp(Calculator)\bin\Debug\ConsoleApp(Calculator).pdb
+C:\С#\71\ConsoleApp(Calculator)\obj\Debug\ConsoleApp(Calculator).csproj.AssemblyReference.cache
+C:\С#\71\ConsoleApp(Calculator)\obj\Debug\ConsoleApp(Calculator).csproj.CoreCompileInputs.cache
+C:\С#\71\ConsoleApp(Calculator)\obj\Debug\ConsoleApp(Calculator).exe
+C:\С#\71\ConsoleApp(Calculator)\obj\Debug\ConsoleApp(Calculator).pdb
